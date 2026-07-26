@@ -420,6 +420,7 @@ UX 방향
 
 
 
+
 *수정전 프롬프트로 제작된 이미지
 
 수정전 프롬프트
@@ -560,6 +561,16 @@ Rounded Icon
 iPhone 스타일의 모바일 앱 지도/리스트 화면(UI)
 Modern Mobile App UI
 9:16 비율
+
+<img width="1024" height="1024" alt="626773535-af44665f-97f7-4693-a65d-99ef8fba82b5" src="https://github.com/user-attachments/assets/61fcba6f-f421-498d-8f0d-709235eb2792" />
+
+
+프롬프트 수정이유 
+네이토에서 프롬프트를 돌린결과 한글이 깨져서 알아보지못함
+
+
+
+
 
 3.Figma 프로젝트 (1개)
 생성된 이미지를 배치하여 화면 흐름을 구성한 프로젝트 링크
